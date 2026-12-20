@@ -1,0 +1,47 @@
+# M3-AD Training Environment (Stage 1: RAWS SFT + Stage 2: RCRL EasyR1)
+# Verified with Python 3.10.19 (CUDA 12.x)
+#
+# Recommended setup:
+#   conda create -n M3ADTrain python=3.10 -y && conda activate M3ADTrain
+#   pip install -r requirements_train.txt
+#   pip install flash-attn==2.7.4.post1 --no-build-isolation
+#   pip install -e EasyR1 --no-deps
+
+# Core PyTorch & HuggingFace stack
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+transformers==4.57.0
+accelerate==1.12.0
+peft==0.18.1
+datasets==4.4.2
+qwen-vl-utils==0.0.14
+
+# Stage 1 SFT (DeepSpeed ZeRO-3)
+deepspeed>=0.15.0
+
+# Stage 2 RCRL (EasyR1 / verl + vLLM rollout + Ray)
+vllm==0.11.0
+ray[default]==2.53.0
+liger-kernel==0.6.4
+tensordict==0.10.0
+torchdata==0.11.0
+codetiming==1.4.0
+omegaconf==2.3.0
+mathruler==0.1.0
+pylatexenc==2.10
+wandb==0.23.1
+
+# Data & utilities
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+pillow==12.1.0
+pyarrow==22.0.0
+einops==0.8.1
+sentencepiece==0.2.1
+protobuf==6.33.2
+tiktoken==0.12.0
+PyYAML==6.0.3
+pydantic==2.12.5
+tqdm==4.67.1

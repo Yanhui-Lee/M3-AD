@@ -1,0 +1,9 @@
+[
+    {
+        "images": [
+          "Logical & Relational Scenes/breakfast_box/test/component_missing/069.png"
+        ],
+        "problem": "<image>Are there any defects in the query image?",
+        "answer": "<type>component missing</type><location>(0.081,0.527) (0.457,0.904)</location><answer>yes</answer>"
+    }
+]

@@ -1,0 +1,72 @@
+# --- 本地整理工具 / 编辑器 / 系统文件 ---
+_trash/
+.vscode/
+.codex
+.idea/
+.DS_Store
+*.swp
+tools/trash.sh
+
+# --- Python 缓存与构建产物 ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+lyh_cache_once/
+wandb/
+
+# --- 第三方子目录内无关 CI 配置 ---
+EasyR1/.github/
+trl/.github/
+
+# --- 日志与推理输出 ---
+*.log
+nohup.out
+outputs/
+Inference/**/results/
+
+# --- 数据集与模型目录（仅提交 .gitkeep 空文件夹占位） ---
+M3-AD-FT/*
+!M3-AD-FT/.gitkeep
+
+M3-AD-Bench/*
+!M3-AD-Bench/.gitkeep
+
+final_model/*
+!final_model/BaseModel/
+final_model/BaseModel/*
+!final_model/BaseModel/.gitkeep
+!final_model/RA-Monitor/
+final_model/RA-Monitor/*
+!final_model/RA-Monitor/.gitkeep
+
+# --- 两阶段训练 JSON（数据本体托管在 HuggingFace，仅保留占位与 dataset_info.json） ---
+data/M3-AD/*
+!data/M3-AD/.gitkeep
+easy_r1_rl_format_data.json
+
+# --- 大文件 / 权重 / 断点 / 论文 PDF ---
+*.pdf
+*.run
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# --- 图像本体（仅保留 README 展示图与 EasyR1 文档配图） ---
+*.png
+*.jpg
+*.jpeg
+*.JPG
+*.bmp
+*.tif
+*.tiff
+!Image/**
+!EasyR1/assets/**
+OriginData/
+M3AD_ref/
